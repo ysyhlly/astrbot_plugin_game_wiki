@@ -1,0 +1,38 @@
+{
+  "build_id": "19b5c8931f195a7f",
+  "files": {
+    "__init__.py": "e8740e82ad5ffbc2f5be8ad035836e44fe8624199cfecdddf1c632639475eb12",
+    "_conf_schema.json": "6ae76a60a424f0e30f705a897181a745c905e24341ed252f652bd222e87fc214",
+    "api.py": "bf6538dcd3ae3803ac2f851612a3dea8633a9f1f2ee1d13f51d125ff39cbfa3b",
+    "config_schema.json": "9ae96c350882ac1e16173b8f30169802eb22edc3e12f0b983ce127bb0c8873d3",
+    "defaults.py": "a0f07d89cbf0b593ff4deec5a84d29c51e053c17411201f0546bcaa5050c2731",
+    "main.py": "c9db529f973f2c01679f9cccfe296eca20e9d663407a04005711e4371fbf88ae",
+    "mcp_server.py": "f448e269a5a8e85a8d1d34d72f63d758739421a0732808cb40ed48ed3c681e74",
+    "metadata.yaml": "8a192033274ad74a74b2164463439ec7fa3ee7e587024d010c13e3fa581670d0",
+    "requirements.txt": "f56db5e3050532d211ddd94fbfa7c9337ac3de98bf129b44c7b564bc784b40ca",
+    "runtime.py": "d874aa9dcb5a9bcc8558ec3aa32ba6c43d55c49a8e7b39fffbbe6906081afe0f",
+    "services/__init__.py": "83df18ff29079826c6434cad56befa130150a59d3cd8acb6ec4f71cd525cf18a",
+    "services/codex_catalog.py": "6599773e1de0bba08e8821f2420cddc0d80ac5e4aab0c5243c8e297b61ca79ac",
+    "services/duckov.py": "52eecd24cb71953519ba600d4060c7174c69ef0e63267634d894a209d4c207d0",
+    "services/html_cleaner.py": "22692cc768c6d7df29fe0ac2c32396db36aa24300101f91d9614de0d7b4961af",
+    "services/mediawiki_client.py": "8f06b189cb84861a1184629de431be354b2f585102eb566cda0884ffb1ad68e8",
+    "services/previews.py": "95ea1eafaacd048863e819c0f22f366296c10b67e6dcdc1a8447a825ac52b87a",
+    "services/query_rewrite.py": "bc892ff39eb89d46ed9146d34516fa43a1908bb37f346846f1fb9852033d0bf9",
+    "services/routing.py": "3db5d095e7492c0852e9c5c15f477bde3f2b07bee4c4a22e5b469e2616de65cd",
+    "services/search_results.py": "500a5c47ee074cf314926e79326df0eb40298c1bdece3739b14f2e2d3af9001e",
+    "services/sections.py": "29d6979db162160773ae8a4f76b1412e2f87808c712c8220b6799e4e63f1855d",
+    "services/singleflight.py": "f1365fe736ca02d0fe10fe6be76d9989343181cdcde16f1219f091a9523168be",
+    "services/spire_codex_client.py": "f809aa66cc589681d72de6e9ec2593188309fc1157ee9d38edc03f5fc76997c6",
+    "services/wiki_service.py": "2af7e189ad4d686a4dc14e150a46bfe84251be3b9114754206a635430d79b395",
+    "store/__init__.py": "2801ad04352c620b58f336ac041f267656ae7b8c5da12bdba59900a0f623474b",
+    "store/cache_keys.py": "0ef2c561b1e25c078d430ccffb29bc16a3a8ff2a3b2b38dde58a3246379b878f",
+    "store/wiki_cache.py": "d265ec19c6e73bb7b2697210bef764ce9e6a74151e3834df77821ecaadad2c0f"
+  },
+  "image_host": "4.30.3",
+  "module": "astrbot_plugin_game_wiki",
+  "tested_hosts": [
+    "4.30.3",
+    "4.30.5"
+  ],
+  "version": "2.5.2+local.20261226.1"
+}

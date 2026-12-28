@@ -1,18 +1,17 @@
 {
-  "build_id": "65e280428164af85",
+  "build_id": "c7a24fb4cd13b5a5",
   "files": {
-    ".gitattributes": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651",
     "README.md": "f6d9a2290edf4bf06556b9a1feb7f34d4018c8b62b13e6c1da8c929a64ca83c4",
     "__init__.py": "e8740e82ad5ffbc2f5be8ad035836e44fe8624199cfecdddf1c632639475eb12",
     "_conf_schema.json": "771e54c8aea0b109dba5f675395cc307d8f0c84e7307556d08180075b2ea3f03",
     "api.py": "9c0488a05d12e1c0eb7a6cf50a68e714ff903767ad8b60e21a9fc4c775cbcc52",
     "config_schema.json": "818af8e273acdb9817dc9a6018e07087e63667f63ec4ba98273cb149703519fe",
     "cover.png": "e85868606836fd3e9804323f67c82e38b6c6b47928509e968d33b5aa8e5b122f",
-    "defaults.py": "a0f07d89cbf0b593ff4deec5a84d29c51e053c17411201f0546bcaa5050c2731",
+    "defaults.py": "1e4fe662b54f69c32e11b6970c662bf22ab9c7dd721c0313354120c953f4049c",
     "logo.png": "1d2717bc3fbf97a460fbf8ba0664eb24874942dd5f042bc82c03a8801e1eb6be",
     "main.py": "ceb65fd5c1437e703f7d27c02919c1b5ea7548525e606717dc712354b519733a",
     "mcp_server.py": "efa4d63440b469867326e8e823f4904095bd3f98a4d8ef0068d1952a051e2675",
-    "metadata.yaml": "e7e85c62a8a8fffca994ceba246fcc45957effdd5e0f1419a76947aa089c9a2f",
+    "metadata.yaml": "411e0090983bf7c907f019e930758a3a2975d1695aff0959d633725db617d91e",
     "requirements.txt": "f56db5e3050532d211ddd94fbfa7c9337ac3de98bf129b44c7b564bc784b40ca",
     "runtime.py": "c6ab5e106e552ca0dbc86d95f8f7050fe162b6a77da259832584e07842366c49",
     "services/__init__.py": "83df18ff29079826c6434cad56befa130150a59d3cd8acb6ec4f71cd525cf18a",
@@ -38,5 +37,5 @@
     "4.30.3",
     "4.30.5"
   ],
-  "version": "2.5.2+local.20261226.1"
+  "version": "2.5.3"
 }

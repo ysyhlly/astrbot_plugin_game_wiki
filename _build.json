@@ -1,18 +1,18 @@
 {
-  "build_id": "067eb4f5cba7d675",
+  "build_id": "89e9bf922437e442",
   "files": {
-    "README.md": "955c774627007b782f5acfef832103ea4f74f71fb29d6d1c8026ddc853d3bf27",
+    "README.md": "064463eb346d0f1e8b722d05be9643dfbe61f9cea20dd850a48d5e31cc153b07",
     "__init__.py": "e8740e82ad5ffbc2f5be8ad035836e44fe8624199cfecdddf1c632639475eb12",
     "_conf_schema.json": "e8c6cad000dc37b2b9fb07cf035c34e010525cd541498e86b4053f94f16edad0",
     "api.py": "03242e88a8eca4c565dccc71e6d7a61cbdc45d39bd3ec22a7e92795840c9c174",
     "config_schema.json": "53be38b5dace9af8d43dbf16f96e346c8a4fbcb41473ba4dbbd6bfe7ea004620",
     "cover.png": "e85868606836fd3e9804323f67c82e38b6c6b47928509e968d33b5aa8e5b122f",
     "custom_games.py": "9f44983f72f44242145d58c7aec80f178dfffa1166f307a9b885a731cf7cdf76",
-    "defaults.py": "e756bc87d0e9f95d13aab7c8fff8c7a533cff5dbae210a5e9b84dd53f9329b05",
+    "defaults.py": "a3714da86dd5ef452172f6a170ed1e8c8752965ebf236f539712364ef4ba9c36",
     "logo.png": "1d2717bc3fbf97a460fbf8ba0664eb24874942dd5f042bc82c03a8801e1eb6be",
     "main.py": "483d15b17b30c5fb7a388fdaf56b7f25dd46f6bf20472c224c02bbd9590498af",
     "mcp_server.py": "9c9058670c9c9a32e5f4f772e6d844aa661da3c973f285978d9e2184369feb96",
-    "metadata.yaml": "8e65e01e5347bb61b5f6d74802484d3832afcdddeb2e73dcccb2c83ecb4bf825",
+    "metadata.yaml": "586e38a23e8c66fa0cb3fedfc76725d0bb8d36f388c5a380a97a630c3b86aaf6",
     "requirements.txt": "f56db5e3050532d211ddd94fbfa7c9337ac3de98bf129b44c7b564bc784b40ca",
     "runtime.py": "d5132d68beee8eef6706adacb8bd157a2be8d58e058b54177a9ca7f2b388d244",
     "services/__init__.py": "83df18ff29079826c6434cad56befa130150a59d3cd8acb6ec4f71cd525cf18a",
@@ -35,7 +35,8 @@
   "image_host": "4.30.3",
   "module": "astrbot_plugin_game_wiki",
   "tested_hosts": [
+    "4.30.3",
     "4.30.5"
   ],
-  "version": "2.6.3"
+  "version": "2.7.0"
 }
